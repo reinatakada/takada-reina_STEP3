@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    background-color: #faf8f5;
+    color: #333;
+    font-family: "Yu Gothic", sans-serif;
+    line-height: 1.8;
+  }
+  
+  header {
+    background-color: #6b4f3f;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  
+  nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  nav a {
+    color: rgb(252, 244, 235);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    color: #ffd9a0;
+  }
+  
+  main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  
+  section {
+    margin-bottom: 60px;
+    text-align: center;
+  }
+  
+  h2 {
+    border-bottom: 3px solid #6b4f3f;
+    padding-bottom: 8px;
+    width: fit-content;
+    margin: 0 auto 30px;
+  }
+  
+  img {
+    max-width: 100%;
+    border-radius: 15px;
+  }
+  
+  #menu {
+    text-align: center;
+  }
+  
+  #menu div {
+    display: inline-block;
+    width: 25%;
+    margin: 10px;
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    vertical-align: top;
+  }
+  
+  #menu div:hover {
+    transform: translateY(-5px);
+  }
+  
+  form {
+    width: 400px;
+    margin: 0 auto;
+    text-align: left;
+  }
+  
+  input,
+  textarea,
+  button {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  button {
+    background-color: #6b4f3f;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #4f382c;
+  }
+  
+  footer {
+    background-color: #3b2a22;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+  
